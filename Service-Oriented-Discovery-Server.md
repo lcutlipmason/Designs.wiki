@@ -19,3 +19,5 @@ AWS ELB is also a traditional proxy-based load balancing solution whereas with E
 Another important aspect that differentiates proxy-based load balancing from load balancing using Eureka is that your application can be resilient to the outages of the load balancers, since the information regarding the available servers is cached on the client. This does require a small amount of memory, but buys better resiliency.
 
 **Basic Architecture:**
+
+![](https://github.com/lcutlipmason/Designs/blob/master/images/eureka_architecture.png)
