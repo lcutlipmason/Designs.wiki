@@ -13,7 +13,7 @@ The Config Server is a central place to manage and secure external properties fo
 
 **Basic Architecture:**
 
-
+![](https://github.com/lcutlipmason/Designs/blob/master/images/config-server.png)
 
 
 **Git Repostiory:**
