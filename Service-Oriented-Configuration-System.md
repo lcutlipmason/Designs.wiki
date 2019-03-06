@@ -23,6 +23,10 @@ Git Repository will be a central repository for non-prod with another repository
 **Sample Data Exchange Application Service Layout (DEV):**
 
 This is an example of how each environment's properties files will be stored.
+* DEV
+* * properties.yaml
+* QA
+* * properties.yaml
 
 
 
