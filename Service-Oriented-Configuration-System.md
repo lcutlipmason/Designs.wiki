@@ -24,9 +24,9 @@ Git Repository will be a central repository for non-prod with another repository
 
 This is an example of how each environment's properties files will be stored.
 * DEV
- * properties.yaml
+** properties.yaml
 * QA
- * properties.yaml
+** properties.yaml
 
 
 
