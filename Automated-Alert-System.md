@@ -21,3 +21,6 @@ Alerting - Run ElastAlert (opensource from Yelp) to send to SNS.
   * Logs: https://console.aws.amazon.com/cloudwatch/home?region=us-east-1#logs:
 * ElasticSearch Curator
   * AWS Version: https://docs.aws.amazon.com/elasticsearch-service/latest/developerguide/curator.html
+
+**Diagrams: **
+* https://github.com/lcutlipmason/Designs/blob/master/Diagrams/Architectural_Diagrams-Audit%20%26%20Logging.pdf
