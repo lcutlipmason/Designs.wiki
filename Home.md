@@ -1,1 +1,1 @@
-Welcome to the Designs wiki!
+LCM's designs and concepts
