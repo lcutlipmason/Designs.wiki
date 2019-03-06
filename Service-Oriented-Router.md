@@ -9,6 +9,7 @@ Zuul is a JVM-based router and server-side load balancer from Netflix. Zuul is t
 https://cloud.spring.io/spring-cloud-netflix/multi/multi__router_and_filter_zuul.html
 
 **Why?:**
+
 The volume and diversity of traffic sometimes results in production issues arising quickly and without warning. We need a system that allows us to rapidly change behavior in order to react to these situations. Zuul uses a range of different types of filters that enables us to quickly and nimbly apply functionality to our edge service. These filters help us perform the following functions:
 
 Authentication and Security - identifying authentication requirements for each resource and rejecting requests that do not satisfy them.
@@ -24,3 +25,6 @@ Load Shedding - allocating capacity for each type of request and dropping reques
 Static Response handling - building some responses directly at the edge instead of forwarding them to an internal cluster
 
 Multiregion Resiliency - routing requests across AWS regions in order to diversify our ELB usage and move our edge closer to our members
+
+**Basic Architecture:**
+![](https://github.com/lcutlipmason/Designs/blob/master/images/zuulexample.png)
